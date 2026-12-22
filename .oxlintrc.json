@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["react", "typescript"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "rules": {
+    "eqeqeq": "error",
+    "no-alert": "error",
+    "no-console": "warn",
+    "no-var": "error",
+    "prefer-const": "error",
+    "react/button-has-type": "error",
+    "react/jsx-key": "error",
+    "react/no-array-index-key": "warn",
+    "react/rules-of-hooks": "error"
+  },
+  "env": {
+    "browser": true,
+    "es2022": true
+  }
+}

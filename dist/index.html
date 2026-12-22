@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attend365 — B.Tech CSE Attendance Tracker (2026–2027)</title>
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('attendance_tracker_v1');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.settings && parsed.settings.theme === 'dark') {
+              document.documentElement.classList.add('dark');
+            }
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (_e) {
+          // Ignore storage read errors during early theme init
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-CH8B-aRI.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bb2s35OU.css">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+  </body>
+</html>
